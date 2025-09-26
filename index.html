@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bot IA Discord - 25+ Modèles d'Intelligence Artificielle Gratuits</title>
+    <meta name="description" content="Bot Discord avec 25+ modèles d'IA gratuits : chat, génération d'images, programmation, traduction. 100% gratuit et open source.">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor-follower" id="cursor-follower"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-robot"></i>
+                <span>Bot IA Discord</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#features">Fonctionnalités</a></li>
+                <li><a href="#models">Modèles IA</a></li>
+                <li><a href="#commands">Commandes</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    100% Gratuit & Open Source
+                </div>
+                <h1 class="hero-title">
+                    Bot Discord avec
+                    <span class="gradient-text">25+ Modèles d'IA</span>
+                    Gratuits
+                </h1>
+                <p class="hero-description">
+                    Discutez avec les meilleures intelligences artificielles du monde : Llama 3.3, GPT-OSS, Codestral, FLUX pour les images, et bien plus. Tout est 100% gratuit !
+                </p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary" id="invite-bot">
+                        <i class="fab fa-discord"></i>
+                        Inviter le Bot
+                    </a>
+                    <a href="#features" class="btn btn-secondary">
+                        <i class="fas fa-info-circle"></i>
+                        Découvrir
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Modèles IA</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">Utilisation</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">0€</span>
+                        <span class="stat-label">Coût</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card">
+                    <div class="card-header">
+                        <div class="card-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="message user-message">
+                            <div class="avatar">👤</div>
+                            <div class="text">Peux-tu m'expliquer l'IA quantique ?</div>
+                        </div>
+                        <div class="message bot-message">
+                            <div class="avatar">🤖</div>
+                            <div class="text">
+                                L'intelligence artificielle quantique combine les principes de la mécanique quantique...
+                                <div class="typing-indicator">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Fonctionnalités Exceptionnelles</h2>
+                <p>Tout ce dont vous avez besoin pour une expérience IA complète sur Discord</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>25+ Modèles d'IA</h3>
+                    <p>Accédez aux meilleurs modèles : Llama 3.3, GPT-OSS, Codestral, Gemini, et bien d'autres, tous gratuits.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Génération d'Images</h3>
+                    <p>Créez des images époustouflantes avec FLUX.1, Stable Diffusion XL, et d'autres modèles avancés.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Assistant Programmation</h3>
+                    <p>Obtenez de l'aide pour coder avec Codestral 22B et CodeGemma, spécialisés en développement.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Conversation Continue</h3>
+                    <p>Discutez naturellement avec le bot qui garde le contexte de votre conversation.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Traduction Multi-langues</h3>
+                    <p>Traduisez instantanément dans 12+ langues avec une qualité professionnelle.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Star Citizen</h3>
+                    <p>Guide spécialisé pour Star Citizen : vaisseaux, navigation, commerce, et stratégies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Models Section -->
+    <section id="models" class="models">
+        <div class="container">
+            <div class="section-header">
+                <h2>Modèles d'Intelligence Artificielle</h2>
+                <p>Explorez notre collection de 25+ modèles IA de classe mondiale</p>
+            </div>
+            
+            <div class="models-tabs">
+                <button class="tab-btn active" data-tab="text">💬 Génération de Texte</button>
+                <button class="tab-btn" data-tab="image">🎨 Génération d'Images</button>
+                <button class="tab-btn" data-tab="code">💻 Programmation</button>
+                <button class="tab-btn" data-tab="premium">💎 Premium PRO</button>
+            </div>
+
+            <div class="tab-content active" id="text">
+                <div class="models-grid">
+                    <div class="model-card featured">
+                        <div class="model-badge">⚡ Ultra-Rapide</div>
+                        <h3>Llama 3.3 70B (Groq)</h3>
+                        <p>Le plus puissant modèle open source. Expert en raisonnement, code et conversations avancées.</p>
+                        <div class="model-features">
+                            <span>Vitesse extrême</span>
+                            <span>Raisonnement avancé</span>
+                            <span>Code expert</span>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <div class="model-badge">🧠 120B Paramètres</div>
+                        <h3>GPT-OSS 120B (Groq)</h3>
+                        <p>Avec recherche web et exécution de code intégrées. Le plus avancé technologiquement.</p>
+                        <div class="model-features">
+                            <span>Recherche web</span>
+                            <span>Exécution code</span>
+                            <span>Ultra-puissant</span>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <div class="model-badge">🚀 Google AI</div>
+                        <h3>Gemini 2.5 Flash</h3>
+                        <p>Dernière génération de Google AI. Ultra-rapide et intelligent.</p>
+                        <div class="model-features">
+                            <span>Multimodal</span>
+                            <span>Très rapide</span>
+                            <span>Google AI</span>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <div class="model-badge">🌟 Équilibré</div>
+                        <h3>Mistral 7B Instruct</h3>
+                        <p>Excellent pour le raisonnement, les mathématiques et la logique.</p>
+                        <div class="model-features">
+                            <span>Mathématiques</span>
+                            <span>Logique</span>
+                            <span>Raisonnement</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="image">
+                <div class="models-grid">
+                    <div class="model-card featured">
+                        <div class="model-badge">🔥 Le Meilleur</div>
+                        <h3>FLUX.1 Schnell</h3>
+                        <p>Réalisme photographique exceptionnel avec génération ultra-rapide. 100% gratuit.</p>
+                        <div class="model-features">
+                            <span>Photoréalisme</span>
+                            <span>Ultra-rapide</span>
+                            <span>Gratuit</span>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <div class="model-badge">⚡ Instantané</div>
+                        <h3>Turbo (Pollinations)</h3>
+                        <p>Génération instantanée avec excellente qualité artistique.</p>
+                        <div class="model-features">
+                            <span>Instantané</span>
+                            <span>Qualité</span>
+                            <span>Artistique</span>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <div class="model-badge">🎨 Créatif</div>
+                        <h3>Stable Diffusion XL</h3>
+                        <p>Standard de l'industrie pour la génération d'images créatives.</p>
+                        <div class="model-features">
+                            <span>Standard</span>
+                            <span>Créativité</span>
+                            <span>Polyvalent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="code">
+                <div class="models-grid">
+                    <div class="model-card featured">
+                        <div class="model-badge">👨‍💻 Expert</div>
+                        <h3>Codestral 22B (Groq)</h3>
+                        <p>Spécialiste programmation multi-langages : Python, JavaScript, C++, et plus.</p>
+                        <div class="model-features">
+                            <span>Multi-langages</span>
+                            <span>Débogage</span>
+                            <span>Documentation</span>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <div class="model-badge">💎 Google</div>
+                        <h3>CodeGemma 7B (Groq)</h3>
+                        <p>Spécialisé génération et compréhension de code avec refactoring.</p>
+                        <div class="model-features">
+                            <span>Génération</span>
+                            <span>Compréhension</span>
+                            <span>Refactoring</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="premium">
+                <div class="models-grid">
+                    <div class="model-card premium">
+                        <div class="model-badge premium">💎 PRO</div>
+                        <h3>Qwen 2.5 Coder 32B</h3>
+                        <p>Expert absolu en programmation professionnelle et architecture logicielle.</p>
+                        <div class="model-features">
+                            <span>Code professionnel</span>
+                            <span>Architecture</span>
+                            <span>32B paramètres</span>
+                        </div>
+                    </div>
+                    <div class="model-card premium">
+                        <div class="model-badge premium">🔬 PRO</div>
+                        <h3>DeepSeek R1</h3>
+                        <p>Rival de GPT-o1 en raisonnement mathématique et scientifique.</p>
+                        <div class="model-features">
+                            <span>Mathématiques</span>
+                            <span>Sciences</span>
+                            <span>Logique formelle</span>
+                        </div>
+                    </div>
+                    <div class="model-card premium">
+                        <div class="model-badge premium">💎 PRO</div>
+                        <h3>FLUX.1 Pro</h3>
+                        <p>Qualité commerciale ultime pour génération d'images professionnelles.</p>
+                        <div class="model-features">
+                            <span>Qualité commerciale</span>
+                            <span>Réalisme parfait</span>
+                            <span>Ultra-détaillé</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commands Section -->
+    <section id="commands" class="commands">
+        <div class="container">
+            <div class="section-header">
+                <h2>Commandes du Bot</h2>
+                <p>Toutes les commandes pour utiliser pleinement votre bot IA</p>
+            </div>
+            <div class="commands-grid">
+                <div class="command-category">
+                    <h3><i class="fas fa-comments"></i> Chat & Conversation</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>/chat [prompt]</code>
+                            <p>Posez une question à l'IA de votre choix</p>
+                        </div>
+                        <div class="command-item">
+                            <code>/conversation start</code>
+                            <p>Démarrer une conversation continue avec contexte</p>
+                        </div>
+                        <div class="command-item">
+                            <code>/conversation stop</code>
+                            <p>Arrêter la conversation continue</p>
+                        </div>
+                        <div class="command-item">
+                            <code>/conversation status</code>
+                            <p>Voir le statut de la conversation</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="command-category">
+                    <h3><i class="fas fa-image"></i> Génération d'Images</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>/image [prompt]</code>
+                            <p>Générer une image avec l'IA</p>
+                        </div>
+                        <div class="command-item">
+                            <code>Options :</code>
+                            <p>• 1024x1024 (carré)<br>• 1280x768 (paysage)<br>• 768x1280 (portrait)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <h3><i class="fas fa-cog"></i> Configuration</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>/settings</code>
+                            <p>Configuration complète du bot (5 pages)</p>
+                        </div>
+                        <div class="command-item">
+                            <code>/language [langue]</code>
+                            <p>Configurer la langue des réponses</p>
+                        </div>
+                        <div class="command-item">
+                            <code>/backup</code>
+                            <p>Sauvegarder votre historique de chat</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <h3><i class="fas fa-rocket"></i> Star Citizen</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>/starcitizen ships</code>
+                            <p>Conseils et guides sur les vaisseaux</p>
+                        </div>
+                        <div class="command-item">
+                            <code>/starcitizen navigation</code>
+                            <p>Guides de navigation et exploration</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <h3><i class="fas fa-language"></i> Traduction</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>/translate [texte]</code>
+                            <p>Traduire un texte dans 12+ langues</p>
+                        </div>
+                        <div class="command-item">
+                            <code>Langues supportées :</code>
+                            <p>🇫🇷 🇺🇸 🇪🇸 🇩🇪 🇮🇹 🇵🇹 🇷🇺 🇯🇵 🇰🇷 🇨🇳 🇸🇦 🇳🇱</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>25+</h3>
+                        <p>Modèles d'IA Disponibles</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>&lt; 3s</h3>
+                        <p>Temps de Réponse Moyen</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>100%</h3>
+                        <p>Gratuit & Open Source</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>∞</h3>
+                        <p>Utilisateurs Simultanés</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Prêt à Commencer ?</h2>
+                <p>Rejoignez des milliers d'utilisateurs qui découvrent l'IA avec notre bot Discord</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fab fa-discord"></i>
+                        <h3>Inviter le Bot</h3>
+                        <p>Ajoutez notre bot IA à votre serveur Discord en un clic</p>
+                        <button class="btn btn-primary" id="invite-btn">
+                            <i class="fab fa-discord"></i>
+                            Inviter Maintenant
+                        </button>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <h3>Code Source</h3>
+                        <p>Le projet est 100% open source. Consultez le code sur GitHub</p>
+                        <a href="#" class="btn btn-secondary">
+                            <i class="fab fa-github"></i>
+                            Voir le Code
+                        </a>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-life-ring"></i>
+                        <h3>Support</h3>
+                        <p>Besoin d'aide ? Notre communauté est là pour vous aider</p>
+                        <a href="#" class="btn btn-secondary">
+                            <i class="fas fa-comments"></i>
+                            Discord Support
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-demo">
+                    <h3>Essayez maintenant !</h3>
+                    <p>Utilisez ces commandes une fois le bot invité :</p>
+                    <div class="demo-commands">
+                        <div class="demo-command">
+                            <code>/chat Explique-moi l'intelligence artificielle</code>
+                        </div>
+                        <div class="demo-command">
+                            <code>/image A beautiful sunset over the mountains</code>
+                        </div>
+                        <div class="demo-command">
+                            <code>/settings</code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-robot"></i>
+                        <span>Bot IA Discord</span>
+                    </div>
+                    <p>Le bot Discord le plus complet avec 25+ modèles d'IA gratuits. Développé avec ❤️ pour la communauté.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Fonctionnalités</h4>
+                    <ul>
+                        <li><a href="#models">Modèles IA</a></li>
+                        <li><a href="#commands">Commandes</a></li>
+                        <li><a href="#features">Génération d'Images</a></li>
+                        <li><a href="#features">Conversation Continue</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#commands">Documentation</a></li>
+                        <li><a href="#">Discord Support</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Projet</h4>
+                    <ul>
+                        <li><a href="#">Open Source</a></li>
+                        <li><a href="#">Contribuer</a></li>
+                        <li><a href="#">Changelog</a></li>
+                        <li><a href="#">License MIT</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2025 Bot IA Discord. Tous droits réservés. Projet Open Source sous licence MIT.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Confidentialité</a>
+                    <a href="#">Conditions</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
